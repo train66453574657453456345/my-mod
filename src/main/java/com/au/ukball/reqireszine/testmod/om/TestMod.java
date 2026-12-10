@@ -21,7 +21,7 @@ public class TestMod implements ModInitializer {
 		// However, some things (like resources) may still be uninitialized.
 		// Proceed with mild caution.
 
-		LOGGER.info("Hello Fabric world!");
+		LOGGER.info("hello enderman!");
 	}
 
 	public static Identifier id(String path) {

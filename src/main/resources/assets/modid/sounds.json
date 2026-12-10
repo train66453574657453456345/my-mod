@@ -1,0 +1,5 @@
+{
+  "psycho_drone": {
+    "sounds": [{ "name": "modid:psycho_drone", "stream": true }]
+  }
+}

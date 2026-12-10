@@ -2,37 +2,23 @@
 	"schemaVersion": 1,
 	"id": "modid",
 	"version": "${version}",
-	"name": "Example Mod",
-	"description": "Dummy",
-	"authors": [
-		"UKBall"
-	],
-	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
-	},
-	"license": "CC BY-NC",
-	"icon": "assets/modid/icon.png",
+	"name": "TestMod",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-          "com.au.ukball.reqireszine.testmod.om.TestMod"
+			"com.au.ukball.reqireszine.testmod.om.TestMod"
 		],
 		"client": [
-          "com.au.ukball.reqireszine.testmod.om.client.ExampleModClient"
+			"com.au.ukball.reqireszine.testmod.om.PsychoDrone"
 		]
 	},
 	"mixins": [
-		"modid.mixins.json",
-		{
-			"config": "modid.client.mixins.json",
-			"environment": "client"
-		}
+		"modid.mixins.json"
 	],
 	"depends": {
-		"fabricloader": ">=0.20.1",
-		"minecraft": "~26.1",
+		"fabricloader": ">=0.18.4",
+		"minecraft": "*",
 		"java": ">=25",
-		"fabric-api": "0.145.1+26.1"
+		"fabric-api": "*"
 	}
 }
