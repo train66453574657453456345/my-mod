@@ -9,7 +9,7 @@
 			"com.au.ukball.reqireszine.testmod.om.TestMod"
 		],
 		"client": [
-			"com.au.ukball.reqireszine.testmod.om.PsychoDrone"
+			"com.au.ukball.reqireszine.testmod.om.client.PsychoDrone"
 		]
 	},
 	"mixins": [

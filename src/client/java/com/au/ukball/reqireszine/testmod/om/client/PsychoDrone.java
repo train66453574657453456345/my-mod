@@ -1,4 +1,4 @@
-package com.au.ukball.reqireszine.testmod.om;
+package com.au.ukball.reqireszine.testmod.om.client;
 
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
@@ -35,7 +35,7 @@ public class PsychoDrone implements ClientModInitializer {
 
     private static class Drone extends AbstractTickableSoundInstance {
         Drone() {
-            super(SOUND, SoundSource.HOSTILE, SoundInstance.createUnseededRandom());
+            super(SOUND, SoundSource.HOSTILE, net.minecraft.util.RandomSource.create());
             this.looping = true;
             this.relative = true; // plays inside your head
             this.attenuation = SoundInstance.Attenuation.NONE;
