@@ -20,7 +20,7 @@ public abstract class EnderManMixin {
     // Water and rain no longer hurt
     @ModifyReturnValue(method = "isSensitiveToWater", at = @At("RETURN"))
     private boolean waterproof(boolean original) {
-        return false;
+        return true;
     }
 
     // Stop avoiding water when pathfinding
