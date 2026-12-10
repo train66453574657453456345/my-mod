@@ -1,9 +1,9 @@
 {
 	"required": true,
-	"package": "com.example.mixin",
+	"package": "com.au.ukball.reqireszine.testmod.om.mixin",
 	"compatibilityLevel": "JAVA_25",
 	"mixins": [
-      "com.au.ukball.reqireszine.testmod.om.mixin.ExampleMixin"
+		"ExampleMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
