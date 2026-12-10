@@ -1,4 +1,4 @@
-package com.example.client;
+package com.au.ukball.reqireszine.testmod.om.client;
 
 import net.fabricmc.api.ClientModInitializer;
 
